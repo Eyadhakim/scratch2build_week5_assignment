@@ -93,15 +93,3 @@ In your `squad-[name]-capstone` repository, the Backend & Data Lead opens a PR o
 - [ ] Sample `INSERT INTO` seed rows
 - [ ] At least 3 core `SELECT` queries
 
-## Resources
-- [MDN – `Window.localStorage`](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)
-- [MDN – `JSON`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON)
-- [JavaScript.info – localStorage & sessionStorage](https://javascript.info/localstorage)
-- [JavaScript.info – Error handling with `try...catch`](https://javascript.info/try-catch)
-- [Chrome DevTools – View and edit localStorage](https://developer.chrome.com/docs/devtools/storage/localstorage)
-
-## Stuck for More Than 30 Minutes?
-1. Read the exact Console error and line number.
-2. Check the MDN / JavaScript.info links above.
-3. Ping your Squad Pod Lead.
-4. Post your snippet and an error screenshot in Discord `#technical-support`.
