@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scratch2Build — Assignment #5: Persistent Activity Manager</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="header-inner">
+        <h1>FCAI E-Club — Persistent Activity Manager</h1>
+        <p>
+          Week 5 Assignment #5 · Implement <code>js/storageManager.js</code> and
+          verify in Chrome DevTools
+        </p>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- Status Banner for Feedback & Validation Errors -->
+      <div
+        id="status-banner"
+        class="status-banner"
+        role="status"
+        aria-live="polite"
+      ></div>
+
+      <!-- Create / Edit Record Form -->
+      <section class="card">
+        <h2 id="form-heading">Add New Activity Record</h2>
+        <form id="activity-form" novalidate>
+          <input type="hidden" id="edit-id" />
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="title-input">Activity Title</label>
+              <input
+                type="text"
+                id="title-input"
+                placeholder="e.g., REST API & Fetch Workshop"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="category-select">Category</label>
+              <select id="category-select">
+                <option value="Technical">Technical</option>
+                <option value="Design">Design</option>
+                <option value="Competition">Competition</option>
+                <option value="Community">Community</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="status-select">Status</label>
+              <select id="status-select">
+                <option value="open">Open</option>
+                <option value="in_progress">In Progress</option>
+                <option value="completed">Completed</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" id="submit-btn" class="btn btn-primary">
+              Save Record
+            </button>
+            <button
+              type="button"
+              id="cancel-edit-btn"
+              class="btn btn-secondary hidden"
+            >
+              Cancel Edit
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Stored Records Table -->
+      <section class="card">
+        <div class="section-header">
+          <h2>Stored Records (<span id="record-count">0</span>)</h2>
+          <button type="button" id="export-btn" class="btn btn-outline">
+            Export JSON
+          </button>
+        </div>
+
+        <div id="records-list" class="records-list"></div>
+      </section>
+
+      <!-- JSON Export / Import Sandbox -->
+      <section class="card">
+        <h2>JSON Serialization &amp; Import Playground</h2>
+        <p class="helper-text">
+          Use this panel to inspect serialized JSON output or test safe schema
+          validation on import.
+        </p>
+        <textarea
+          id="json-io-box"
+          rows="6"
+          placeholder='Click "Export JSON" to inspect stored JSON, or paste a JSON array here to test importJSON()...'
+        ></textarea>
+        <div class="form-actions">
+          <button type="button" id="import-btn" class="btn btn-primary">
+            Import JSON
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script src="./js/storageManager.js"></script>
+    <script src="./js/app.js"></script>
+  </body>
+</html>
